@@ -23,7 +23,7 @@ START → plan → generate → execute ──success──→ END
 
 Every prompt includes the column names, types, sample rows, null counts and numeric stats, so the model doesn't have to guess column names. The last 5 questions, with their code, are passed along too, so follow-ups like "now filter that to 2024 only" work.
 
-## Setup
+## Setup:
 
 Needs Python 3.11 or later (built and tested on 3.13).
 
