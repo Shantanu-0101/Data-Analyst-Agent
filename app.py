@@ -1,7 +1,3 @@
-"""Streamlit UI: upload a CSV, ask questions in plain English, see tables, charts and answers.
-
-Run with: streamlit run app.py
-"""
 import numbers
 
 import streamlit as st
