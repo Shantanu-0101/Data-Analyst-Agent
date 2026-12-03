@@ -4,7 +4,7 @@ Upload a CSV, ask questions in plain English, and get answers as tables, charts 
 
 ![The Streamlit app answering a question](outputs/app_screenshot.jpg)
 
-## How it works
+## How it works:
 
 The agent is a LangGraph `StateGraph` with four nodes:
 
